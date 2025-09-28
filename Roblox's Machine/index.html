@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roblox's Machine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+        <h1>Roblox's Machine</h1>
+        <input type="number" id="ipt_num" placeholder="Digite um número">
+        <button onclick="converter()">Converter</button>
+
+        <div class="result" id="resultado">
+
+        </div>
+    </div>
+    <script>
+    function converter(){
+        var num = Number(ipt_num.value.trim());
+        var resultadoDiv = document.getElementById("resultado");
+        var valorDecimal = parseInt(num, 10);
+        var binario = valorDecimal.toString(2);
+        var hexadecimal = valorDecimal.toString(16).toUpperCase();
+
+        resultadoDiv.innerHTML = `
+        <p><Strong>Decimal:</Strong><br>${valorDecimal}</p><br><br>
+        <p><Strong>Binário:</Strong><br>${binario}</p><br><br>
+        <p><Strong>Hexadecimal:</Strong><br>${hexadecimal}</p>
+        `
+    }
+</script>
+</body>
+</html>
+
